@@ -160,6 +160,25 @@ const archiveGroups = [
           "en": "test text",
           "uk": "тестовий текст"
         }
+      },
+      {
+        "slug": "p-unknown-o-178",
+        "title": {
+          "en": "P-???-O-178",
+          "uk": "P-???-O-178"
+        },
+        "id": null,
+        "body": {
+          "en": "test text",
+          "uk": "тестовий текст"
+        },
+        "image": {
+          "src": "assets/photos/MICSEANIOS/TESSELATED_COASTER.png",
+          "alt": {
+            "en": "Tessellated coaster",
+            "uk": "Підставка з гіперболічною мозаїкою"
+          }
+        }
       }
     ]
   },
@@ -187,6 +206,18 @@ const archiveGroups = [
         "title": {
           "en": "Activation of P-O-178",
           "uk": "Активація P-O-178"
+        },
+        "id": null,
+        "body": {
+          "en": "test text",
+          "uk": "тестовий текст"
+        }
+      },
+      {
+        "slug": "wish-fulfillment",
+        "title": {
+          "en": "Wish Fulfillment",
+          "uk": "Виконання бажань"
         },
         "id": null,
         "body": {

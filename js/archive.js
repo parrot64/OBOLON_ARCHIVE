@@ -81,6 +81,15 @@ function showArticle(entry) {
     element("h1", localized(entry.title)),
     element("p", localized(entry.body))
   );
+  if (entry.image) {
+    const figure = element("figure", undefined, "article-image");
+    const image = element("img");
+    image.src = entry.image.src;
+    image.alt = localized(entry.image.alt);
+    image.loading = "lazy";
+    figure.append(image, element("figcaption", localized(entry.image.alt)));
+    article.append(figure);
+  }
   main.append(article);
 }
 function relatedArticles(slugs, target) {
