@@ -14,7 +14,7 @@ const sitePages = {
   "goi": {
     "title": {
       "en": "Groups of Interest (GOI)",
-      "uk": "Групи інтересів (GOI)"
+      "uk": "Групи інтересів (ГИ)"
     },
     "body": {
       "en": "",
@@ -29,7 +29,6 @@ const sitePages = {
         "articles": [
           "obolon",
           "old-research-center",
-          "them",
           "infinite-loop"
         ]
       },

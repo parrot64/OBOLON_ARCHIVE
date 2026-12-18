@@ -19,7 +19,7 @@ const interfaceText = {
     "event": "EVENT",
     "notFound": "Record not found",
     "related": "Related articles",
-    "footer": "Archive prototype v0.2.2 · A fictional worldbuilding project. Not an official municipal resource.",
+    "footer": "Archive prototype v0.2.3 · A fictional worldbuilding project. Not an official municipal resource.",
     "language": "Language",
     "logo": "OBOLON ARCHIVE logo"
   },
@@ -30,7 +30,7 @@ const interfaceText = {
     "home": "Головна",
     "archive": "Покажчик архіву",
     "pages": "Сторінки",
-    "goi": "Групи інтересів (GOI)",
+    "goi": "Групи інтересів (ГИ)",
     "military": "Військові",
     "oboltube": "obolonTUBE",
     "entries": "записів",
@@ -41,7 +41,7 @@ const interfaceText = {
     "event": "ПОДІЯ",
     "notFound": "Запис не знайдено",
     "related": "Пов’язані статті",
-    "footer": "Прототип архіву v0.2.2 · Вигаданий творчий проєкт. Не є офіційним міським ресурсом.",
+    "footer": "Прототип архіву v0.2.3 · Вигаданий творчий проєкт. Не є офіційним міським ресурсом.",
     "language": "Мова",
     "logo": "Логотип архіву Оболоні"
   }

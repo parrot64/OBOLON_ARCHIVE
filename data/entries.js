@@ -211,6 +211,13 @@ const archiveGroups = [
         "body": {
           "en": "test text",
           "uk": "тестовий текст"
+        },
+        "image": {
+          "src": "assets/photos/MICSEANIOS/PO178_ACTIVATION_PIC_B.jpg",
+          "alt": {
+            "en": "P-O-178 activation — photograph B",
+            "uk": "Активація P-O-178 — фото Б"
+          }
         }
       },
       {
