@@ -6,27 +6,38 @@
 <title>OBOLON ARCHIVE</title>
 <link rel="stylesheet" href="css/main.css">
 <script defer src="data/entries.js"></script>
+<script defer src="data/pages.js"></script>
+<script defer src="data/translations.js"></script>
 <script defer src="js/archive.js"></script>
 </head>
 <body>
 <header class="masthead">
-  <div class="wrap">
-    <p class="eyebrow">Municipal information &amp; anomaly database</p>
-    <a class="brand" href="#archive">OBOLON ARCHIVE</a>
-    <p class="subtitle">Substructures / Objects / Events</p>
+  <div class="wrap header-layout">
+    <a class="logo-link" href="#home"><img class="archive-logo" id="archive-logo" src="assets/logos/OBOLON_ARCHIVE.png" alt="OBOLON ARCHIVE logo"></a>
+    <div class="header-text">
+      <p class="eyebrow" id="eyebrow"></p>
+      <a class="brand" href="#home">OBOLON ARCHIVE</a>
+      <p class="subtitle" id="subtitle"></p>
+    </div>
+    <div class="language-control">
+      <span id="language-label">Language</span>
+      <div role="group" aria-labelledby="language-label">
+        <button type="button" data-language="en" lang="en">EN</button>
+        <button type="button" data-language="uk" lang="uk">UA</button>
+      </div>
+    </div>
   </div>
 </header>
 <div class="wrap layout">
   <aside>
-    <nav aria-label="Archive navigation">
-      <a class="home" href="#archive">Archive index</a>
+    <nav id="archive-nav" aria-label="Archive navigation">
       <div id="navigation"></div>
     </nav>
   </aside>
   <main id="content" tabindex="-1">
-    <noscript>Enable JavaScript to browse the archive.</noscript>
+    <noscript>Enable JavaScript to browse the archive. / Увімкніть JavaScript для перегляду архіву.</noscript>
   </main>
 </div>
-<footer class="wrap footer">Archive prototype v0.1 &middot; A fictional worldbuilding project. Not an official municipal resource.</footer>
+<footer class="wrap footer" id="footer"></footer>
 </body>
 </html>

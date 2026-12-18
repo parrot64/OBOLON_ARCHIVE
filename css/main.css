@@ -39,3 +39,16 @@ h2 { font-size: 19px; margin: 24px 0 10px; }
   aside { border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 20px; }
   nav #navigation { display: grid; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); gap: 12px; }
 }
+
+.header-layout { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.logo-link { flex: 0 0 auto; display: flex; align-items: center; }
+.archive-logo { display: block; width: clamp(70px, 12vw, 115px); max-height: 115px; object-fit: contain; }
+.header-text { flex: 1; min-width: 180px; }
+.language-control { display: flex; flex-direction: column; gap: 5px; font-size: 13px; }
+.language-control button { font: inherit; cursor: pointer; border: 1px solid #9ba88c; color: #f3f3ea; background: transparent; padding: 5px 12px; }
+.language-control button[aria-pressed="true"] { color: #253c34; background: #e0e7dc; font-weight: bold; }
+.language-control button:focus-visible, .masthead a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (max-width: 720px) {
+  .header-layout { gap: 12px; }
+  .language-control { flex-direction: row; align-items: center; }
+}
