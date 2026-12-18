@@ -146,6 +146,7 @@ for (const button of document.querySelectorAll("[data-language]")) {
 }
 updateInterface();
 render();
+window.obolonArchiveReady = true;
 window.addEventListener("hashchange", () => {
   render();
   main.focus({preventScroll: true});
