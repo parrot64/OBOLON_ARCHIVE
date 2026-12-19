@@ -1,1 +1,47 @@
-test text
+OBOLON ARCHIVE
+EVENT-117 — ACTIVATION OF P-O-178
+Revision 1 | English
+
+PART I — DESCRIPTION
+
+Event-117 refers to the unexpected activation of the Pochaina O-178 Reactor (P-O-178), designated Substructure-089. The Event is recurrent and is not to be confused with the original major incident associated with the installation.
+
+The causes of these activations have not been reliably established. Although the military retains access to P-O-178, it remains unclear whether individual activations are initiated deliberately, occur as a consequence of recurring faults, or are associated with other anomalous phenomena within Substructure-178.
+
+OBSERVABLE PHENOMENA
+
+One of the visible phenomena associated with Event-117 is the yellow illumination of clouds above the district during the night. Such illumination has been documented photographically. The appearance of this phenomenon alone, however, is insufficient to confirm that an activation has occurred.
+
+Reports of Event-117 have coincided with disturbances in the HSTO and an increase in the frequency of other anomalous Events. The reported effects are not restricted to the immediate surroundings of P-O-178.
+
+It is important to distinguish an increase in the probability of an Event from the occurrence of the Event itself. An activation does not necessarily produce an identifiable anomaly at every affected location. The geographical extent of its influence, the duration of the increased activity and the relationship between individual activations and specific Events have not been established.
+
+HISTORICAL BACKGROUND
+
+Recovered military documentation directs that P-O-178 be disengaged following the termination of the original O-178 research operation. Subsequent observations associated with Event-117 are difficult to reconcile with this notice.
+
+The archive has also obtained a problem-and-response register associated with the installation. The register describes increasingly frequent irregularities affecting the facility, including spatial and temporal inconsistencies. It is not presently known whether the recovered register describes the period preceding the original major incident or a later period of instability.
+
+The existence of Event-117 does not establish the current operational condition of P-O-178. Nor does it establish that an activation constitutes a repetition of the original major incident. Further information concerning the installation itself is provided in the entry for Substructure-089.
+
+PART II — ATTACHED MATERIALS
+
+PHOTOGRAPHIC EVIDENCE
+
+Photograph B — P-O-178 activation
+Date of recording: unavailable
+Photographer: unavailable
+
+A photograph associated with a reported occurrence of Event-117. The original circumstances and precise relationship between the recorded illumination and reactor activity have not been independently established.
+
+RELATED RECOVERED RECORDS
+
+Document 1 — P-O-178: Problem and Response Register
+Document 2 — Project Termination Notice
+
+RELATED ENTRIES
+
+Pochaina O-178 Reactor
+Obolon
+
+END OF ENTRY

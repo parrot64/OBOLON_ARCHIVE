@@ -61,7 +61,7 @@ async function loadRecord(target, relativePath, sourceHeader = false) {
   const messages = interfaceText[language];
   target.replaceChildren(element("p", messages.loading, "meta"));
   try {
-    const response = await fetch("texts/" + language + "/" + relativePath + ".txt?v=0.3.2", {cache: "no-cache"});
+    const response = await fetch("texts/" + language + "/" + relativePath + ".txt?v=0.3.3", {cache: "no-cache"});
     if (!response.ok) throw Error("HTTP " + response.status);
     const source = await response.text();
     target.replaceChildren();

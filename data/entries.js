@@ -156,6 +156,8 @@ const archiveGroups = [
           "uk": "Активація P-O-178"
         },
         "id": 117,
+        "revision": 1,
+        "sourceHeader": true,
         "image": {
           "src": "assets/photos/MICSEANIOS/PO178_ACTIVATION_PIC_B.jpg",
           "alt": {
