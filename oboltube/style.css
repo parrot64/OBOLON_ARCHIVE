@@ -1,0 +1,33 @@
+/* Independent obolTUBE theme; shared layout comes from css/main.css. */
+.tube {
+  --tube-blue: #2738D6;
+  --paper: #f0f2ff;
+  --ink: #172052;
+  --muted: #47518b;
+  --line: #bec5f0;
+  --accent: var(--tube-blue);
+  --panel: #fff;
+}
+.tube .masthead { background: var(--tube-blue); border-bottom-color: #1928a9; color: white; }
+.tube .header-layout { flex-wrap: wrap; }
+.tube-logo { display: block; width: 96px; height: 64px; object-fit: contain; }
+.tube .brand { letter-spacing: 0; }
+.tube .language-control button { border-color: #c4caff; color: white; }
+.tube .language-control button[aria-pressed="true"] { background: white; color: var(--tube-blue); }
+.tube-main { padding-block: 24px 40px; max-width: 980px; }
+.tube-main .back-link { display: inline-block; padding: 0; margin-bottom: 20px; border: 0; }
+.tube-main .back-link:hover { background: transparent; text-decoration: underline; }
+.tube-main h1 { margin-bottom: 20px; color: var(--tube-blue); }
+.tube-record { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--tube-blue); }
+.tube-video { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 65vh; background: #10152d; object-fit: contain; }
+.tube-info { padding: 18px 24px; }
+.tube-info h2 { margin: 0 0 14px; color: var(--tube-blue); }
+.tube-metadata { margin: 0; display: grid; gap: 8px; }
+.tube-metadata div { display: grid; grid-template-columns: minmax(100px, 150px) 1fr; gap: 12px; }
+.tube-metadata dt { font-weight: 600; }
+.tube-metadata dd { margin: 0; color: var(--muted); }
+@media (max-width: 480px) {
+  .tube-logo { width: 66px; height: 48px; }
+  .tube-info { padding: 14px; }
+  .tube .header-text { min-width: 0; }
+}

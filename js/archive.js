@@ -34,6 +34,7 @@ function recordLinks(language) {
   const links = new Map(entries.map(entry => [entry.title[language], route(entry)]));
   for (const doc of archiveDocuments) links.set(doc.title[language], "#document/" + doc.slug);
   links.set(language === "en" ? "obolonTUBE RECORDINGS — RELATED LINKS" : "ЗАПИСИ obolonTUBE — ПОВ’ЯЗАНІ ПОСИЛАННЯ", "#oboltube");
+  links.set(language === "en" ? "Open obolTUBE" : "Відкрити obolTUBE", "oboltube/index.html");
   return links;
 }
 function formatRecord(target, source, language, sourceHeader) {
@@ -60,7 +61,7 @@ async function loadRecord(target, relativePath, sourceHeader = false) {
   const messages = interfaceText[language];
   target.replaceChildren(element("p", messages.loading, "meta"));
   try {
-    const response = await fetch("texts/" + language + "/" + relativePath + ".txt?v=0.3.0", {cache: "no-cache"});
+    const response = await fetch("texts/" + language + "/" + relativePath + ".txt?v=0.3.1", {cache: "no-cache"});
     if (!response.ok) throw Error("HTTP " + response.status);
     const source = await response.text();
     target.replaceChildren();

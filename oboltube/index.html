@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>obolTUBE</title>
+<link rel="stylesheet" href="../css/main.css?v=0.3.1">
+<link rel="stylesheet" href="style.css?v=0.3.1">
+<script defer src="player.js?v=0.3.1"></script>
+</head>
+<body class="tube">
+<header class="masthead">
+  <div class="wrap header-layout">
+    <a class="tube-brand" href="./" aria-label="obolTUBE home">
+      <img src="../assets/logos/obolTUBE_%232738D6.png" alt="obolTUBE" class="tube-logo">
+    </a>
+    <div class="header-text"><a class="brand" href="./">obolTUBE</a></div>
+    <div class="language-control">
+      <span id="language-label" data-text="language">Language</span>
+      <div role="group" aria-labelledby="language-label">
+        <button type="button" data-language="en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-language="uk" lang="uk" aria-pressed="false">UA</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap tube-main">
+  <nav aria-label="Archive link"><a class="back-link" href="../index.html#oboltube" data-text="back">← Obolon Archive</a></nav>
+  <h1 data-text="videos">Videos</h1>
+  <article class="tube-record">
+    <video class="tube-video" controls playsinline preload="metadata" aria-label="Video, unknown title" id="video">
+      <source src="../assets/videos/PO178_ACTIVATION.mp4" type="video/mp4">
+      Your browser does not support embedded video.
+    </video>
+    <div class="tube-info">
+      <h2 data-text="unknown">Unknown</h2>
+      <dl class="tube-metadata">
+        <div><dt data-text="uploader">Uploader</dt><dd data-text="unknown">Unknown</dd></div>
+        <div><dt data-text="date">Upload date</dt><dd data-text="unknown">Unknown</dd></div>
+        <div><dt data-text="views">Views</dt><dd data-text="unknown">Unknown</dd></div>
+        <div><dt data-text="description">Description</dt><dd data-text="unknown">Unknown</dd></div>
+      </dl>
+    </div>
+  </article>
+</main>
+<footer class="wrap footer" data-text="footer">obolTUBE · A fictional video-sharing platform.</footer>
+</body>
+</html>
