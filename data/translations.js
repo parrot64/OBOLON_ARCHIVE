@@ -19,9 +19,14 @@ const interfaceText = {
     "event": "EVENT",
     "notFound": "Record not found",
     "related": "Related articles",
-    "footer": "Archive prototype v0.2.3 · A fictional worldbuilding project. Not an official municipal resource.",
+    "footer": "Archive prototype v0.3.0 · A fictional worldbuilding project. Not an official municipal resource.",
     "language": "Language",
-    "logo": "OBOLON ARCHIVE logo"
+    "logo": "OBOLON ARCHIVE logo",
+    "loading": "Loading record…",
+    "loadError": "Could not load this text file. Refresh the page and check that the file exists.",
+    "revision": "Revision",
+    "recoveryPreview": "Development preview: all staged redactions are currently visible. Permanently classified excerpts remain obscured.",
+    "returnObolon": "← Substructure-178 — Obolon"
   },
   "uk": {
     "eyebrow": "Міська інформаційна база та архів аномалій",
@@ -41,8 +46,13 @@ const interfaceText = {
     "event": "ПОДІЯ",
     "notFound": "Запис не знайдено",
     "related": "Пов’язані статті",
-    "footer": "Прототип архіву v0.2.3 · Вигаданий творчий проєкт. Не є офіційним міським ресурсом.",
+    "footer": "Прототип архіву v0.3.0 · Вигаданий творчий проєкт. Не є офіційним міським ресурсом.",
     "language": "Мова",
-    "logo": "Логотип архіву Оболоні"
+    "logo": "Логотип архіву Оболоні",
+    "loading": "Завантаження запису…",
+    "loadError": "Не вдалося завантажити текстовий файл. Оновіть сторінку та перевірте наявність файла.",
+    "revision": "Редакція",
+    "recoveryPreview": "Режим розробки: усі поетапно приховані уривки наразі видимі. Остаточно засекречені уривки залишаються прихованими.",
+    "returnObolon": "← Субструктура-178 — Оболонь"
   }
 };

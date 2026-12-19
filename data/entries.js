@@ -1,5 +1,5 @@
 "use strict";
-// Each entry has its own English and Ukrainian title and body. Unknown canon IDs stay null.
+// Entry metadata. Edit the corresponding files under texts/en/ and texts/uk/ for article prose.
 const archiveGroups = [
   {
     "label": {
@@ -15,10 +15,8 @@ const archiveGroups = [
           "uk": "Оболонь"
         },
         "id": 178,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "revision": 5,
+        "sourceHeader": true
       },
       {
         "slug": "infinite-epicentr",
@@ -26,11 +24,7 @@ const archiveGroups = [
           "en": "Infinite EPICENTR",
           "uk": "Нескінченний ЕПІЦЕНТР"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "living-building",
@@ -38,11 +32,7 @@ const archiveGroups = [
           "en": "The Living Building",
           "uk": "Жива будівля"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "old-research-center",
@@ -50,11 +40,7 @@ const archiveGroups = [
           "en": "The Old Research Center",
           "uk": "Старий дослідницький центр"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "gwc",
@@ -62,11 +48,7 @@ const archiveGroups = [
           "en": "All Roads Lead to the GWC",
           "uk": "Усі дороги ведуть до ВКС"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "three-factories",
@@ -74,11 +56,7 @@ const archiveGroups = [
           "en": "The Three Factories",
           "uk": "Три заводи"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "p-o-178",
@@ -86,11 +64,7 @@ const archiveGroups = [
           "en": "Pochaina O-178 Reactor",
           "uk": "Почайнський реактор O-178"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "wellmart",
@@ -98,11 +72,7 @@ const archiveGroups = [
           "en": "Wellmart",
           "uk": "Wellmart"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       }
     ]
   },
@@ -119,11 +89,7 @@ const archiveGroups = [
           "en": "Forest",
           "uk": "Форест"
         },
-        "id": 156,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": 156
       },
       {
         "slug": "sweshe-myaso",
@@ -131,11 +97,7 @@ const archiveGroups = [
           "en": "Sweshe Myaso",
           "uk": "Свіже м’ясо"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "them",
@@ -143,11 +105,7 @@ const archiveGroups = [
           "en": "T.H.E.M. / T.H.E.Y.",
           "uk": "T.H.E.M. / T.H.E.Y."
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "burger-with-eggs",
@@ -155,11 +113,7 @@ const archiveGroups = [
           "en": "Burger with Eggs",
           "uk": "Бургер з яйцями"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "p-unknown-o-178",
@@ -168,10 +122,6 @@ const archiveGroups = [
           "uk": "P-???-O-178"
         },
         "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        },
         "image": {
           "src": "assets/photos/MICSEANIOS/TESSELATED_COASTER.png",
           "alt": {
@@ -195,11 +145,7 @@ const archiveGroups = [
           "en": "Infinite Loop",
           "uk": "Нескінченна петля"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       },
       {
         "slug": "reactor-activation",
@@ -208,10 +154,6 @@ const archiveGroups = [
           "uk": "Активація P-O-178"
         },
         "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        },
         "image": {
           "src": "assets/photos/MICSEANIOS/PO178_ACTIVATION_PIC_B.jpg",
           "alt": {
@@ -226,11 +168,7 @@ const archiveGroups = [
           "en": "Wish Fulfillment",
           "uk": "Виконання бажань"
         },
-        "id": null,
-        "body": {
-          "en": "test text",
-          "uk": "тестовий текст"
-        }
+        "id": null
       }
     ]
   }

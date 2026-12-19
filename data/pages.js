@@ -1,12 +1,8 @@
 "use strict";
-// Localized standalone pages and GOI related-article lists.
+// Page metadata and GOI links. Page prose lives under texts/<language>/pages/.
 const sitePages = {
   "home": {
     "title": {
-      "en": "main page",
-      "uk": "головна сторінка"
-    },
-    "body": {
       "en": "main page",
       "uk": "головна сторінка"
     }
@@ -15,10 +11,6 @@ const sitePages = {
     "title": {
       "en": "Groups of Interest (GOI)",
       "uk": "Групи інтересів (ГИ)"
-    },
-    "body": {
-      "en": "",
-      "uk": ""
     },
     "factions": [
       {
@@ -76,10 +68,6 @@ const sitePages = {
       "en": "Military",
       "uk": "Військові"
     },
-    "body": {
-      "en": "test text",
-      "uk": "тестовий текст"
-    },
     "articles": [
       "old-research-center",
       "three-factories",
@@ -92,10 +80,6 @@ const sitePages = {
     "title": {
       "en": "obolonTUBE",
       "uk": "obolonTUBE"
-    },
-    "body": {
-      "en": "test text",
-      "uk": "тестовий текст"
     }
   }
 };

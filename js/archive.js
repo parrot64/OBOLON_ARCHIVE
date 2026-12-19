@@ -24,6 +24,65 @@ function link(text, href) {
   node.href = href;
   return node;
 }
+
+// A stage tag is author-side markup. All staged passages remain readable
+// until the archive's fictional mnestic progression system is implemented.
+function revealText(source) {
+  return source.replace(/\[S\d+:([\s\S]*?)\]/g, "$1");
+}
+function recordLinks(language) {
+  const links = new Map(entries.map(entry => [entry.title[language], route(entry)]));
+  for (const doc of archiveDocuments) links.set(doc.title[language], "#document/" + doc.slug);
+  links.set(language === "en" ? "obolonTUBE RECORDINGS — RELATED LINKS" : "ЗАПИСИ obolonTUBE — ПОВ’ЯЗАНІ ПОСИЛАННЯ", "#oboltube");
+  return links;
+}
+function formatRecord(target, source, language, sourceHeader) {
+  let body = source.replace(/\r\n/g, "\n");
+  if (sourceHeader) body = body.split("\n").slice(3).join("\n");
+  body = revealText(body).trim();
+  const links = recordLinks(language);
+  for (const block of body.split(/\n\s*\n/)) {
+    if (!block.trim()) continue;
+    const lines = block.split("\n");
+    const heading = lines.length === 1 && /\p{L}/u.test(block) &&
+      block === block.toUpperCase() && block.length <= 130;
+    const node = element(heading ? "h2" : "p");
+    for (const [i, line] of lines.entries()) {
+      if (i) node.append("\n");
+      const href = links.get(line.trim());
+      node.append(href ? link(line, href) : element("span", line));
+    }
+    target.append(node);
+  }
+}
+async function loadRecord(target, relativePath, sourceHeader = false) {
+  const language = currentLanguage;
+  const messages = interfaceText[language];
+  target.replaceChildren(element("p", messages.loading, "meta"));
+  try {
+    const response = await fetch("texts/" + language + "/" + relativePath + ".txt?v=0.3.0", {cache: "no-cache"});
+    if (!response.ok) throw Error("HTTP " + response.status);
+    const source = await response.text();
+    target.replaceChildren();
+    formatRecord(target, source, language, sourceHeader);
+  } catch (error) {
+    target.replaceChildren(element("p", messages.loadError, "load-error"));
+    console.error("Archive text loading failed:", relativePath, error);
+  }
+}
+function showDocument(doc) {
+  document.title = localized(doc.title) + " | OBOLON ARCHIVE";
+  main.append(link(t("returnObolon"), "#substructure/obolon"));
+  const article = element("article", undefined, "article recovered-document");
+  article.append(element("p", t("revision") + " " + doc.revision, "meta"),
+    element("h1", localized(doc.title)),
+    element("p", t("recoveryPreview"), "recovery-preview"));
+  const content = element("div", undefined, "record-text");
+  article.append(content);
+  main.append(article);
+  loadRecord(content, "documents/" + doc.slug, true);
+}
+
 function buildNavigation() {
   navigation.replaceChildren();
   const section = element("section");
@@ -77,10 +136,12 @@ function showArticle(entry) {
   main.append(link("← " + t("archive"), "#archive"));
   const article = element("article", undefined, "article");
   article.append(
-    element("p", t(entry.type) + "-" + designation(entry) + " / " + t("wip"), "meta"),
-    element("h1", localized(entry.title)),
-    element("p", localized(entry.body))
+    element("p", t(entry.type) + "-" + designation(entry) + " / " + (entry.revision ? t("revision") + " " + entry.revision : t("wip")), "meta"),
+    element("h1", localized(entry.title))
   );
+  const content = element("div", undefined, "record-text");
+  article.append(content);
+  loadRecord(content, entry.type + "/" + entry.slug, !!entry.sourceHeader);
   if (entry.image) {
     const figure = element("figure", undefined, "article-image");
     const image = element("img");
@@ -107,11 +168,17 @@ function showPage(key) {
   const page = sitePages[key];
   document.title = localized(page.title) + " | OBOLON ARCHIVE";
   if (key === "home") {
-    main.append(element("p", localized(page.body)));
+    const content = element("div", undefined, "record-text");
+    main.append(content);
+    loadRecord(content, "pages/" + key);
     return;
   }
   main.append(element("h1", localized(page.title)));
-  if (localized(page.body)) main.append(element("p", localized(page.body)));
+  if (key !== "goi") {
+    const content = element("div", undefined, "record-text");
+    main.append(content);
+    loadRecord(content, "pages/" + key);
+  }
   if (page.factions) {
     for (const faction of page.factions) {
       const heading = element("h2");
@@ -131,7 +198,9 @@ function render() {
   const hash = location.hash || "#home";
   const entry = entries.find(item => route(item) === hash);
   const key = hash.slice(1);
+  const doc = archiveDocuments.find(item => hash === "#document/" + item.slug);
   if (entry) showArticle(entry);
+  else if (doc) showDocument(doc);
   else if (hash === "#archive") showIndex();
   else if (Object.prototype.hasOwnProperty.call(sitePages, key)) showPage(key);
   else {
