@@ -1,5 +1,5 @@
 "use strict";
-// Recovered documents, linked from archive articles. Text lives under texts/<language>/documents/.
+// Recovered documents and reference records.
 const archiveDocuments = [
   {
     "slug": "obolon-proposal",
@@ -19,10 +19,27 @@ const archiveDocuments = [
   },
   {
     "slug": "obolon-research-center",
-    "revision": 2,
+    "revision": 3,
     "title": {
       "en": "Document 3 — Old Research Center: Facility Record and Relocation Notice",
       "uk": "Документ 3 — Старий дослідницький центр: Обліковий запис об’єкта та повідомлення про перенесення"
+    }
+  },
+  {
+    "slug": "p-o-178-fault-register",
+    "revision": 2,
+    "parent": "p-o-178",
+    "title": {
+      "en": "Document 1 — P-O-178: Problem and Response Register",
+      "uk": "Документ 1 — P-O-178: Журнал проблем і заходів"
+    }
+  },
+  {
+    "slug": "abbreviations",
+    "revision": 2,
+    "title": {
+      "en": "Abbreviation Reference",
+      "uk": "Довідник скорочень"
     }
   }
 ];

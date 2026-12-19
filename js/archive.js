@@ -11,7 +11,7 @@ try {
 const localized = value => value[currentLanguage];
 const t = key => interfaceText[currentLanguage][key];
 const route = entry => "#" + entry.type + "/" + entry.slug;
-const designation = entry => entry.id === null ? "???" : String(entry.id);
+const designation = entry => entry.id === null ? "???" : String(entry.id).padStart(3, "0");
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -61,7 +61,7 @@ async function loadRecord(target, relativePath, sourceHeader = false) {
   const messages = interfaceText[language];
   target.replaceChildren(element("p", messages.loading, "meta"));
   try {
-    const response = await fetch("texts/" + language + "/" + relativePath + ".txt?v=0.3.1", {cache: "no-cache"});
+    const response = await fetch("texts/" + language + "/" + relativePath + ".txt?v=0.3.2", {cache: "no-cache"});
     if (!response.ok) throw Error("HTTP " + response.status);
     const source = await response.text();
     target.replaceChildren();
@@ -73,7 +73,9 @@ async function loadRecord(target, relativePath, sourceHeader = false) {
 }
 function showDocument(doc) {
   document.title = localized(doc.title) + " | OBOLON ARCHIVE";
-  main.append(link(t("returnObolon"), "#substructure/obolon"));
+  const parent = entries.find(entry => entry.slug === (doc.parent || "obolon"));
+  if (doc.slug === "abbreviations") main.append(link("← " + t("archive"), "#archive"));
+  else if (parent) main.append(link("← " + localized(parent.title), route(parent)));
   const article = element("article", undefined, "article recovered-document");
   article.append(element("p", t("revision") + " " + doc.revision, "meta"),
     element("h1", localized(doc.title)),
@@ -91,6 +93,8 @@ function buildNavigation() {
   for (const key of ["home", "archive", "goi", "military", "oboltube"]) {
     section.append(link(t(key), "#" + key));
   }
+  const reference = archiveDocuments.find(doc => doc.slug === "abbreviations");
+  section.append(link(localized(reference.title), "#document/" + reference.slug));
   navigation.append(section);
   for (const group of archiveGroups) {
     const section = element("section");

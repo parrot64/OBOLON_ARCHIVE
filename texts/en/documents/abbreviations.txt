@@ -1,0 +1,50 @@
+OBOLON ARCHIVE — TERMINOLOGY REFERENCE
+Abbreviation reference
+Revision 2 | English
+
+This is an archive reference page. Entries are arranged approximately by subject rather than by recovery stage. Definitions may reflect different sources and do not imply that every source has complete knowledge of the subject.
+
+O-178 — Obolonium-178
+The designation of the rare anomalous element. Its name predates the name of the settlement.
+
+O-178-H — [S1:Obolonium-178, Hyperbolic variant. Primarily associated with modifications of spatial geometry.]
+
+O-178-C — [S2:Obolonium-178, Changing variant. Primarily associated with changes to the properties of matter and living organisms.]
+
+HSTO — Hyperbolic Space-Time Obolonium
+The technical designation for the anomalous spatial structure of Substructure-178. [S2:Its geometry was deliberately modified into an additional spatial dimension.]
+
+STO — Space-Time Obolonium
+Informal shortened terminology used in discussions of the anomalous spatial structure.
+
+TW / TWs — Tunnel Wormhole / Tunnel Wormholes
+Designated fixed points of access to the anomalous district.
+
+P-O-178 — Pochaina O-178 Reactor
+Substructure-089. [S3:Recovered military documentation connects the installation to the original project to create the HSTO.]
+
+P178 — Informal shorthand for P-O-178.
+
+P-039-O-178 — Designation of a classified government project and its surviving object.
+[S4:The object's tessellated pattern represents at least part of Substructure-178, and the object reportedly consists of depleted O-178.]
+The full expansion of its designation is unavailable.
+
+RIF — Reality Integrity Failure
+Proposed technical term for a critical breakdown in the consistency of observed reality. Informally called a universe bug. [S2:The term may be applied to the inconsistencies associated with Infinite Loop, without establishing a single cause for every RIF.]
+
+T.H.E.M. — [S1:The Hounds are Elongated and Many.]
+T.H.E.Y. — [S1:The Hounds are Elongated and came Yesterday.]
+Both designations refer to the same group. T.H.E.Y. is used as the subject and T.H.E.M. as the object of a sentence, according to context. [S4:Their reported exposure to O-178 lasted approximately 100,000 years in their own experienced time; this duration does not establish their date of appearance in ordinary historical records.]
+
+GWC — Great Wall of China
+Informal name associated with the entry All Roads Lead to the GWC. Ukrainian equivalent: ВКС.
+
+GOI — Groups of Interest
+The archive's classification for relevant groups and factions. Ukrainian abbreviation: ГИ (Групи інтересів).
+
+obolTUBE — Short name for obolonTUBE, the local video-sharing platform.
+The name alone does not identify or authenticate a particular recording.
+
+S1 / S2 / S3 / S4 — Fictional information-recovery thresholds used in author-side redaction markup.
+
+END OF REFERENCE

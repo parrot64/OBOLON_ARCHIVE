@@ -1,5 +1,5 @@
 "use strict";
-// Entry metadata. Edit the corresponding files under texts/en/ and texts/uk/ for article prose.
+// Entry metadata. Article prose is stored in texts/.
 const archiveGroups = [
   {
     "label": {
@@ -15,7 +15,7 @@ const archiveGroups = [
           "uk": "Оболонь"
         },
         "id": 178,
-        "revision": 5,
+        "revision": 6,
         "sourceHeader": true
       },
       {
@@ -64,7 +64,9 @@ const archiveGroups = [
           "en": "Pochaina O-178 Reactor",
           "uk": "Почайнський реактор O-178"
         },
-        "id": null
+        "id": 89,
+        "revision": 3,
+        "sourceHeader": true
       },
       {
         "slug": "wellmart",
@@ -89,7 +91,7 @@ const archiveGroups = [
           "en": "Forest",
           "uk": "Форест"
         },
-        "id": 156
+        "id": 183
       },
       {
         "slug": "sweshe-myaso",
@@ -118,8 +120,8 @@ const archiveGroups = [
       {
         "slug": "p-unknown-o-178",
         "title": {
-          "en": "P-???-O-178",
-          "uk": "P-???-O-178"
+          "en": "P-039-O-178",
+          "uk": "P-039-O-178"
         },
         "id": null,
         "image": {
@@ -153,7 +155,7 @@ const archiveGroups = [
           "en": "Activation of P-O-178",
           "uk": "Активація P-O-178"
         },
-        "id": null,
+        "id": 117,
         "image": {
           "src": "assets/photos/MICSEANIOS/PO178_ACTIVATION_PIC_B.jpg",
           "alt": {

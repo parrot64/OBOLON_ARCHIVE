@@ -1,6 +1,6 @@
 OBOLON ARCHIVE — RECOVERED MILITARY RECORD
 DOCUMENT 3 — OLD RESEARCH CENTER: FACILITY RECORD AND RELOCATION NOTICE
-Draft revision 2 | English | Fictional record
+Revision 3 | English
 
 Facility designation: unavailable
 Date: unavailable
@@ -16,7 +16,7 @@ The facility is situated in the vicinity of a railway. Its research functions ar
 
 An incident recorded by the facility's surveillance system has prompted an immediate reassessment of the continued use of the premises.
 
-[S2:A single specimen of T.H.E.M. was observed entering the facility.] [S1:No personnel were present on the premises at the time of the incident. The assessment was based exclusively on surveillance footage.]
+[S2:A single specimen of T.H.E.M. was observed entering the facility.] [S1:The facility was closed at the time of the incident. The janitor was the only person present and was subsequently unaccounted for. The assessment was based exclusively on surveillance footage.]
 
 [S2:The intended O-178-H protection had not been installed.] The original footage and the complete assessment are not available in the recovered copy of this record.
 

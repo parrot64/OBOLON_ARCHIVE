@@ -1,0 +1,111 @@
+OBOLON ARCHIVE — RECOVERED MILITARY DOCUMENT
+P-O-178: PROBLEM AND RESPONSE REGISTER
+Revision 2 | English
+
+Installation: P-O-178
+Record reference: unavailable
+Date of recovery: unavailable
+
+The following extract is presented in its recovered order. Day numbers are relative to the beginning of the extract. Original calendar dates are unavailable.
+
+DAY 01 — 09:12
+Problem: Clock in the staff room is three minutes slow.
+Response: Difference noted.
+
+DAY 03 — 12:06
+Problem: Something loose in the reactor.
+Response: Something tightened in the reactor.
+
+DAY 04 — 14:38
+Problem: Clock in the staff room is three minutes fast.
+Response: Previous report considered resolved.
+
+DAY 06 — 10:20
+Problem: Corridor B appears on two different floor plans.
+Response: Duplicate floor plan filed separately.
+
+DAY 09 — 09:15
+Problem: Walking to and from the reactor core appears to transport personnel to yesterday.
+Response: Unable to reproduce issue.
+
+DAY 09 — 16:04
+Problem: Staff member reports walking past the same office twice.
+Response: Office counted once for administrative purposes.
+
+DAY 10 — 08:24
+Problem: Gary has disappeared.
+Response: Reactor mechanic vacancy opened.
+
+DAY 10 — 09:02
+Problem: Gary has reappeared.
+Response: Reactor mechanic vacancy closed.
+
+DAY 10 — 11:26
+Problem: A blank report appeared in the completed reports folder.
+Response: Report marked incomplete.
+
+DAY 10 — 17:43
+Problem: Previous report now contains a description of tomorrow's fault.
+Response: Report marked premature.
+
+DAY 11 — 08:02
+Problem: The staff room clock has stopped. It is still displaying the correct time.
+Response: No discrepancy observed.
+
+DAY 11 — 09:07
+Problem: 𓏞 𓂋 𓏏 𓏛 𓀀 𓅓 𓏏 𓊖
+Response: Egyptologist vacancy opened.
+
+DAY 11 — 09:21
+Problem: Previous report cannot be translated.
+Response: Egyptologist vacancy remains open.
+
+DAY 11 — 10:14
+Problem: A request for a replacement chair was received from a room not listed on the floor plan.
+Response: Request rejected. Room does not have an approved furniture allocation.
+
+DAY 11 — 10:31
+Problem: A second request for the chair has appeared, signed by the chair.
+Response: Awaiting clarification of signatory's authority.
+
+DAY 11 — 10:37
+Problem: Gary has submitted a complaint concerning his replacement.
+Response: No replacement has been employed.
+
+DAY 11 — 10:39
+Problem: Personnel list contains one additional name. Nobody recognizes it.
+Response: Entry referred to records department.
+
+DAY 11 — 10:40
+Problem: Two copies of Gary's complaint have been submitted in person at the same time.
+Response: Duplicate submissions filed together.
+
+DAY 11 — 10:42
+Problem: Records department denies that the personnel list ever contained the additional name.
+Response: Original copy retained. No further explanation available.
+
+DAY 11 — 10:43
+Problem: [S3:The number of personnel recorded entering the staff room exceeds the total number of personnel assigned to the facility.]
+Response: Personnel count requested.
+
+DAY 11 — 10:44
+Problem: [S1:The same surveillance image has been filed under three different dates. Each copy contains a different number of chairs.]
+Response: Date of recording could not be established.
+
+DAY 11 — 10:45
+Problem: [S2:The register contains a fault report that has not yet been written. It includes the response to this report.]
+Response: See next entry.
+
+DAY 11 — 10:45
+Problem: See previous entry.
+Response: See previous entry.
+
+DAY 11 — 10:45
+Problem: [S4:P-O-178 is absent from the current facility inventory. Records of personnel remaining inside the facility continue to accumulate.]
+Response: Inventory discrepancy forwarded to administration.
+
+DAY 11 — 10:45
+Problem: The interval between fault reports is no longer measurable.
+Response: No additional response recorded.
+
+END OF RECOVERED EXTRACT

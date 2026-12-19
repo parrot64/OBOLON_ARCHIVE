@@ -1,1 +1,50 @@
-test text
+OBOLON ARCHIVE
+SUBSTRUCTURE-089 — POCHAINA O-178 REACTOR
+Revision 3 | English
+
+PART I — DESCRIPTION
+
+The Pochaina O-178 Reactor (P-O-178), informally referred to as P178, is a military installation associated with the original formation of the Hyperbolic Space-Time Obolonium (HSTO).
+
+P-O-178 contains an exceptionally high concentration of Obolonium-178. Reports of anomalous Events in the surrounding region are more frequent than those in many other parts of Substructure-178. The reactor's activity has also been associated with disturbances occurring beyond its immediate surroundings.
+
+HISTORICAL BACKGROUND
+
+Recovered records associate P-O-178 with the initial O-178 research programme. The original proposal identifies the reactor as an installation connected with the creation of the anomalous research environment.
+
+The circumstances surrounding the major incident at P-O-178 remain incompletely documented. Available records do not establish the precise sequence of all anomalous changes that followed. Evidence concerning the formation of the HSTO and the emergence of sentience within Substructure-178 is collected in the corresponding Obolon entry.
+
+A termination notice declares the original research operation unsuccessful and directs that P-O-178 be disengaged. Other recovered materials and more recent observations suggest that the installation has not remained inactive.
+
+PRESENT CONDITION
+
+The reactor has been reported destroyed. This account is difficult to reconcile with subsequent observations of activity associated with the installation. Reports attribute its apparent resistance to external damage to anomalous curvature of the surrounding space. The precise condition of the installation is not independently verified by the archive.
+
+The military retains access to P-O-178, although it no longer exercises the same control over Substructure-178 as it did during the original project. The reactor is reported to be operated by a reduced crew and to experience recurring faults. A recovered problem-and-response register is included in Part II. Its contents should be understood as a record of reported incidents rather than as an authoritative explanation of the reactor's behaviour.
+
+ACTIVATION EVENTS
+
+The reactor has exhibited unexpected activations. Their causes are not reliably established. Observations associated with these occurrences include yellow illumination of the night clouds and changes in the frequency of anomalous Events within the HSTO.
+
+The installation and the phenomena associated with its activation are documented separately. An activation does not, by itself, establish that the reactor has experienced a repeat of its original major incident.
+
+Further observations are documented in the corresponding Activation of P-O-178 Event entry.
+
+PART II — ATTACHED MATERIALS
+
+Document 1 — P-O-178: Problem and Response Register
+A recovered record of recurring faults and staff responses. The authenticity of individual entries and the completeness of the record have not been established.
+
+Related recovered records:
+Document 1 — O-178: Preliminary Findings and Research Site Proposal
+Document 2 — Project Termination Notice
+
+RELATED ENTRIES
+
+Obolon
+Activation of P-O-178
+The Old Research Center
+The Three Factories
+T.H.E.M. / T.H.E.Y.
+
+END OF ENTRY

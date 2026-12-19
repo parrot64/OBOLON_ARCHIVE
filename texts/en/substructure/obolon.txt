@@ -1,6 +1,6 @@
 OBOLON ARCHIVE
 SUBSTRUCTURE-178 — OBOLON
-Draft revision 5 | English | For author approval
+Revision 6 | English
 
 PART I — DESCRIPTION
 
@@ -31,13 +31,13 @@ The Pochaina O-178 Reactor (P-O-178, informally P178) is associated with the ori
 The reactor's present operational condition cannot be determined from the termination notice alone. The corresponding Substructure and Event records distinguish the installation itself from the occurrences associated with its activation.
 
 
-PROJECT P-???-O-178
+PROJECT P-039-O-178
 
-An object associated with a classified government project bears the designation P-???-O-178. It resembles a tessellated coaster and is reported to consist of depleted O-178. The object is highly sought after by collectors.
+An object associated with a classified government project bears the designation P-039-O-178. It resembles a tessellated coaster and is reported to consist of depleted O-178. The object is highly sought after by collectors.
 
 The pattern is understood to represent at least a portion of Substructure-178. Its resemblance to a decorative hyperbolic tessellation has made its original function difficult to distinguish from its appearance as an ordinary household object. The archive has not established the full extent of the territory represented or the original purpose of the project.
 
-Refer to Object P-???-O-178 for the photograph and further information.
+Refer to Object P-039-O-178 for the photograph and further information.
 
 PART II — ATTACHED MATERIALS
 
@@ -52,19 +52,9 @@ A notice declaring the O-178 operation unsuccessful and directing the disengagem
 Document 3 — Old Research Center: Facility Record and Relocation Notice
 A recovered record concerning the original research facility and the relocation of research activities.
 
-obolonTUBE RECORDINGS — RELATED LINKS
-
-The following recordings are hosted separately on obolonTUBE.
-
-Video 1 — Why the Roads Don't Make Sense (working title)
-An experienced scavenger presents a theory of the HSTO using a lower-dimensional cloth analogy. The views expressed are those of the speaker.
-
-Video 2 — Recovered P-O-178 Failure Footage (working title)
-Recovered footage associated with a reactor malfunction. Recording and transcript pending.
-
 RELATED ENTRIES
 
-P-???-O-178
+P-039-O-178
 Pochaina O-178 Reactor
 Activation of P-O-178
 The Old Research Center
