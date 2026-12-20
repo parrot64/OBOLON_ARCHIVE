@@ -1,1 +1,65 @@
-test text
+OBOLON ARCHIVE
+OBJECT-183 — FOREST
+Revision 1 | English
+
+PART I — DESCRIPTION
+
+Object-183, commonly referred to as Forest, is a humanoid entity associated with several reports of unexplained structural damage and persistent pursuit of individuals within Substructure-178.
+
+Its designation is derived from the repeated appearance of the word "forest" in graffiti found on residential building doors. The relationship between all instances of this inscription and Object-183 has not been established. The presence of the word alone is insufficient evidence of the object's proximity.
+
+Forest possesses considerable physical strength, apparently exceeding that of an ordinary human. The upper limit of this strength is unknown. The archive has not obtained a reliable description of the object's appearance beyond its humanoid form.
+
+SPATIAL BEHAVIOUR
+
+Object-183 appears capable of locating individuals across distances that would ordinarily be difficult to account for using the surrounding geography.
+
+[S2:One explanation is that Forest is capable of locally deforming the HSTO to follow a particular individual. A change in the relative positions of two locations may reduce the distance between the object and the individual without either travelling the distance predicted by an ordinary map.]
+
+It is unclear whether the object has direct knowledge of an individual's location or instead alters the available routes until that individual is reached. Neither the extent nor the precision of this ability has been established.
+
+The reported behaviour of Object-183 suggests persistent fixation on particular individuals. The conditions under which this fixation begins or ends are currently unknown.
+
+ORIGIN
+
+[S3:One hypothesis associates Object-183 with an individual who was formerly an ordinary inhabitant of Substructure-178 and who regularly produced graffiti bearing the name Forest. The precise point at which the individual's anomalous properties emerged is undetermined.]
+
+Reports suggest that Forest's behaviour became increasingly unusual following the incidents documented in Part II. It has been proposed that the object is aware of its own abnormal strength and may itself be afraid of that strength.
+
+[S4:The possibility that the emergence of Object-183 was a deliberate act of Substructure-178 has been considered. The available evidence does not establish how or why such a transformation occurred.]
+
+PART II — ATTACHED MATERIALS
+
+WITNESS ACCOUNT 183-A — THE INSCRIPTIONS
+
+A witness reported noticing graffiti bearing the word "forest" on the doors of residential buildings. On one occasion, the witness added a short insult to one such inscription.
+
+[S1:The resulting inscription read "Forest лох" (roughly, "Forest is a loser").]
+
+The archive does not possess a complete record of the original inscriptions or their authors.
+
+WITNESS ACCOUNT 183-B — THE ELEVATOR
+
+On the following day, the same witness reported hearing repeated heavy impacts associated with an elevator. Damage in the form of dents was subsequently observed.
+
+The source of the impacts was not directly identified in the account. The relationship between the earlier inscription and the damage remains circumstantial.
+
+WITNESS ACCOUNT 183-C — THE TERMINAL
+
+At a later time, the witness encountered an automated teller machine with a smashed display.
+
+A subsequent reconstruction of the incident suggests that the terminal had displayed a message [S1:reading "Forest лох"] shortly before being damaged. Object-183 is believed to have reacted to the message by striking the terminal.
+
+The archive has not established the source of the message. In particular, it is not known whether it originated from an ordinary modification of the terminal, an anomaly within the HSTO, or an intentional alteration of the surroundings by Substructure-178.
+
+ARCHIVE NOTE
+
+The order of the reported observations is known. The order in which the proposed anomalous causes occurred is not.
+
+It would be premature to conclude that the inscriptions, the elevator damage and the damage to the terminal establish a single unbroken chain of events. Their relationship remains the subject of investigation.
+
+RELATED ENTRIES
+
+Obolon
+
+END OF ENTRY
