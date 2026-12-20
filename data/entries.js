@@ -32,7 +32,9 @@ const archiveGroups = [
           "en": "The Living Building",
           "uk": "Жива будівля"
         },
-        "id": null
+        "id": 534,
+        "revision": 1,
+        "sourceHeader": true
       },
       {
         "slug": "old-research-center",

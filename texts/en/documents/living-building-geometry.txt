@@ -1,0 +1,69 @@
+OBOLON ARCHIVE
+DOCUMENT 1 — THE LIVING BUILDING: PRELIMINARY GEOMETRICAL NOTES
+Revision 1 | English
+
+PURPOSE
+
+Substructure-178 possesses a predominantly negatively curved spatial geometry. The interior of the Living Building appears to constitute a region of positive curvature within it.
+
+The following notes describe mathematical models intended to distinguish these two spatial conditions. Numerical examples are illustrative predictions and must not be treated as measurements of the building.
+
+I — SIGN OF CURVATURE
+
+Let K denote the sectional curvature of a region, measured in m^-2. For a region of constant curvature:
+
+K < 0 — Hyperbolic geometry.
+K = 0 — Euclidean geometry.
+K > 0 — Spherical geometry.
+
+For nonzero K, define the curvature radius R = 1 / sqrt(|K|), measured in metres.
+
+The term spherical geometry describes the intrinsic geometry of the space. It does not imply that the building has a spherical exterior.
+
+II — GEODESIC TRIANGLES
+
+A geodesic is the local equivalent of a straight path within curved space.
+
+In a two-dimensional geodesic plane of constant curvature, a simple geodesic triangle enclosing an area A has interior angles alpha, beta and gamma satisfying:
+
+alpha + beta + gamma = pi + K*A
+
+Angles are expressed in radians and A in m^2.
+
+Consequently, the angle sum of such a triangle in a positively curved region exceeds 180 degrees, whereas in a negatively curved region it is less than 180 degrees.
+
+Angles measured between ordinary walls are not sufficient evidence of spatial curvature. The edges must represent geodesics, and the relevant area and angles must be determined intrinsically.
+
+III — GEODESIC CIRCLES
+
+Let r be the geodesic distance from a central point. In the same idealised two-dimensional geometry, the circumference C of a geodesic circle is:
+
+K < 0: C = 2*pi*R*sinh(r/R)
+K = 0: C = 2*pi*r
+K > 0: C = 2*pi*R*sin(r/R), for 0 < r < pi*R
+
+In a positively curved region, the circumference is smaller than that predicted by Euclidean geometry. In a negatively curved region, it is larger.
+
+ILLUSTRATIVE COMPARISON
+
+Assume a curvature radius of 50 m in both non-Euclidean models and a circle of geodesic radius 20 m.
+
+Hyperbolic: C = 129.04 m
+Euclidean:  C = 125.66 m
+Spherical:  C = 122.34 m
+
+These values constitute a comparison of mathematical models only. Actual curvature radius of Substructure-534: ██████ m.
+
+IV — INTERPRETATION
+
+Positive curvature permits effects such as the convergence of nearby geodesics. Such effects may account for some differences between the apparent dimensions of the building and distances measured within it.
+
+Positive curvature alone does not imply sentience, nor does it explain the selective creation of routes leading occupants away from danger.
+
+[S1:A geometrical model may describe the interior of the building at a particular moment without remaining valid for the same route at a later moment.]
+
+[S2:One hypothesis is that the geometry of the Living Building and that of Substructure-178 are subject to distinct forms of spatial modification. A route that appears protective is not, on that basis alone, sufficient evidence of the identity of the consciousness responsible for it.]
+
+The origin of the change in curvature and its relationship to the building's apparent consciousness remain unresolved.
+
+END OF DOCUMENT

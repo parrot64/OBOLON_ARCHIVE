@@ -1,1 +1,51 @@
-test text
+OBOLON ARCHIVE
+SUBSTRUCTURE-534 — THE LIVING BUILDING
+Revision 1 | English
+
+PART I — DESCRIPTION
+
+The Living Building is a structure located within Substructure-178. Its exterior is distinguished by several eye-shaped openings in its façade. These openings are recessed into the building rather than extending outward as conventional balconies. Portions of the interior corridors can be observed through them.
+
+The building is believed to predate the original major incident at P-O-178. Its architectural features are not, by themselves, anomalous.
+
+The Living Building exhibits spatial properties that differ from those commonly associated with the Hyperbolic Space-Time Obolonium (HSTO). In particular, its interior is understood to exhibit positive spatial curvature in contrast to the predominantly negative spatial curvature of Substructure-178.
+
+The extent of the positively curved region remains undetermined. It should not be assumed that the apparent exterior of the building accurately represents the dimensions or geometry of its interior.
+
+GEOMETRY
+
+A principal distinction between the Living Building and Substructure-178 is the expected behaviour of initially neighbouring trajectories. In an idealised region of constant positive curvature, trajectories that begin in parallel directions may converge. In a corresponding region of constant negative curvature, they tend to diverge.
+
+This difference can also be expressed in terms of the angle sums of geodesic triangles and the circumferences of geodesic circles. A preliminary mathematical description of these relationships is included in Part II.
+
+The curvature of the interior is not sufficient, by itself, to explain the reported changes in its internal routes.
+
+BEHAVIOUR
+
+The Living Building appears to possess an independent consciousness. Its apparent behaviour differs from that of Substructure-178, particularly in its interactions with travellers and scavengers.
+
+Rather than merely altering the surrounding geography in response to an individual's presence, the building appears capable of providing routes that lead individuals away from dangerous areas.
+
+It has been proposed that the Living Building possesses a more persistent memory of its surroundings and of the individuals occupying them. The archive has not established the extent of this ability.
+
+The apparently protective nature of the building should not be interpreted as proof that all unusual routes are safe. Similar changes in local geography have been attributed to Substructure-178 itself. It remains unclear whether an observer can reliably distinguish a route created by the Living Building from a route deliberately presented by Substructure-178.
+
+HISTORICAL BACKGROUND
+
+The emergence of the Living Building's apparent sentience is associated with the original major incident at P-O-178. Its condition prior to this incident is believed to have been consistent with that of an ordinary building.
+
+Whether the building's unusual geometry and its apparent sentience emerged simultaneously has not been established. The reason for the difference between its behaviour and that of Substructure-178 is also unknown.
+
+PART II — ATTACHED MATERIALS
+
+Document 1 — The Living Building: Preliminary Geometrical Notes
+A mathematical comparison of positively and negatively curved spaces. The record distinguishes predicted properties of the geometry from changes in routes possibly attributable to the building's behaviour.
+
+Photographic evidence: unavailable.
+
+RELATED ENTRIES
+
+Obolon
+Pochaina O-178 Reactor
+
+END OF ENTRY

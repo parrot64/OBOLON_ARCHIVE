@@ -41,5 +41,14 @@ const archiveDocuments = [
       "en": "Abbreviation Reference",
       "uk": "Довідник скорочень"
     }
+  },
+  {
+    "slug": "living-building-geometry",
+    "revision": 1,
+    "parent": "living-building",
+    "title": {
+      "en": "Document 1 — The Living Building: Preliminary Geometrical Notes",
+      "uk": "Документ 1 — Жива будівля: Попередні геометричні нотатки"
+    }
   }
 ];
