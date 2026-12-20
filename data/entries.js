@@ -103,7 +103,9 @@ const archiveGroups = [
           "en": "Sweshe Myaso",
           "uk": "Свіже м’ясо"
         },
-        "id": 234
+        "id": 234,
+        "revision": 1,
+        "sourceHeader": true
       },
       {
         "slug": "them",

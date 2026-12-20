@@ -1,5 +1,7 @@
-# obolTUBE — initial prototype
+# obolTUBE
 
-This standalone page shares the archive's language preference and base layout. Its blue theme is defined in style.css. The single video uses native HTML controls and the existing MP4 file. All fictional metadata remains unknown. No uploads, comments, accounts or custom redaction controls are implemented yet.
+Independent, bilingual media-post prototype for OBOLON ARCHIVE.
 
-The logo filename contains a literal # character; its HTML URL must encode that as %23.
+Add or edit posts in `posts.js`: give each item a unique ID, a type (`image` or `video`), and its relative media path. Supply optional localized title, uploader, date, views, description, alt text, or a still-image `thumbnail`. Missing metadata displays as Unknown. A video without a thumbnail uses its paused first frame in the feed.
+
+Posts open at `#post/<id>`, with native video controls or the original image. The shared archive-language preference is preserved. No accounts, comments, uploads or backend are implemented.

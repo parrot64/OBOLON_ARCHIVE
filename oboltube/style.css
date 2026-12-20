@@ -15,19 +15,36 @@
 .tube .language-control button { border-color: #c4caff; color: white; }
 .tube .language-control button[aria-pressed="true"] { background: white; color: var(--tube-blue); }
 .tube-main { padding-block: 24px 40px; max-width: 980px; }
-.tube-main .back-link { display: inline-block; padding: 0; margin-bottom: 20px; border: 0; }
-.tube-main .back-link:hover { background: transparent; text-decoration: underline; }
+.tube-main .back-link, .tube-back-posts { display: inline-block; padding: 0; margin-bottom: 20px; border: 0; }
+.tube-main .back-link:hover, .tube-back-posts:hover { background: transparent; text-decoration: underline; }
 .tube-main h1 { margin-bottom: 20px; color: var(--tube-blue); }
-.tube-record { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--tube-blue); }
+.tube-feed { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.tube-post, .tube-record { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--tube-blue); min-width: 0; }
+.tube-post-link { display: block; color: var(--ink); text-decoration: none; height: 100%; }
+.tube-post-link:hover .tube-post-info h2 { text-decoration: underline; }
+.tube-preview { position: relative; aspect-ratio: 16 / 9; background: #10152d; overflow: hidden; }
+.tube-thumbnail-video, .tube-thumbnail-image { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.tube-thumbnail-image { background: #fff; }
+.tube-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 44px; height: 36px; background: #2738D6e8; color: white; border: 1px solid #fff9; border-radius: 5px; pointer-events: none; font-size: 16px; }
+.tube-post-info { padding: 14px 18px 18px; }
+.tube-type { color: var(--muted); font: 12px/1.5 ui-monospace, monospace; text-transform: uppercase; }
+.tube-post-info h2 { margin: 5px 0; color: var(--tube-blue); line-height: 1.3; overflow-wrap: anywhere; }
+.tube-uploader { font-size: 13px; color: var(--muted); margin: 0; }
+.tube-viewer { background: #10152d; display: grid; place-items: center; min-width: 0; }
 .tube-video { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 65vh; background: #10152d; object-fit: contain; }
+.tube-image { display: block; width: 100%; max-width: 720px; height: auto; max-height: 70vh; object-fit: contain; }
+.tube-viewer:has(.tube-image) { background: #fff; min-height: 240px; padding: 16px; }
 .tube-info { padding: 18px 24px; }
-.tube-info h2 { margin: 0 0 14px; color: var(--tube-blue); }
+.tube-info h1 { margin: 5px 0 14px; color: var(--tube-blue); overflow-wrap: anywhere; }
 .tube-metadata { margin: 0; display: grid; gap: 8px; }
-.tube-metadata div { display: grid; grid-template-columns: minmax(100px, 150px) 1fr; gap: 12px; }
+.tube-metadata div { display: grid; grid-template-columns: minmax(100px, 150px) minmax(0, 1fr); gap: 12px; }
 .tube-metadata dt { font-weight: 600; }
-.tube-metadata dd { margin: 0; color: var(--muted); }
+.tube-metadata dd { margin: 0; color: var(--muted); overflow-wrap: anywhere; white-space: pre-wrap; }
+.tube-media-error { margin: 0; padding: 12px; color: #fff; background: #172052; text-align: center; }
+.tube-preview .tube-media-error { position: absolute; inset: auto 0 0; font-size: 12px; }
 @media (max-width: 480px) {
   .tube-logo { width: 66px; height: 48px; }
   .tube-info { padding: 14px; }
   .tube .header-text { min-width: 0; }
+  .tube-metadata div { grid-template-columns: 1fr; gap: 0; }
 }
