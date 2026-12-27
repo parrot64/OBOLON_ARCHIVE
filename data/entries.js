@@ -15,7 +15,7 @@ const archiveGroups = [
           "uk": "Оболонь"
         },
         "id": 178,
-        "revision": 6,
+        "revision": 7,
         "sourceHeader": true
       },
       {
@@ -113,7 +113,9 @@ const archiveGroups = [
           "en": "T.H.E.M. / T.H.E.Y.",
           "uk": "T.H.E.M. / T.H.E.Y."
         },
-        "id": null
+        "id": null,
+        "revision": 2,
+        "sourceHeader": true
       },
       {
         "slug": "burger-with-eggs",
@@ -121,7 +123,9 @@ const archiveGroups = [
           "en": "Burger with Eggs",
           "uk": "Бургер з яйцями"
         },
-        "id": null
+        "id": null,
+        "revision": 2,
+        "sourceHeader": true
       },
       {
         "slug": "p-unknown-o-178",
@@ -129,14 +133,16 @@ const archiveGroups = [
           "en": "P-039-O-178",
           "uk": "P-039-O-178"
         },
-        "id": null,
+        "id": 393,
         "image": {
           "src": "assets/photos/MICSEANIOS/TESSELATED_COASTER.png",
           "alt": {
             "en": "Tessellated coaster",
             "uk": "Підставка з гіперболічною мозаїкою"
           }
-        }
+        },
+        "revision": 2,
+        "sourceHeader": true
       }
     ]
   },

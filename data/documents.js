@@ -36,7 +36,7 @@ const archiveDocuments = [
   },
   {
     "slug": "abbreviations",
-    "revision": 2,
+    "revision": 3,
     "title": {
       "en": "Abbreviation Reference",
       "uk": "Довідник скорочень"

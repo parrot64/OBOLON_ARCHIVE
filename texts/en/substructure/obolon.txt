@@ -1,6 +1,6 @@
 OBOLON ARCHIVE
 SUBSTRUCTURE-178 — OBOLON
-Revision 6 | English
+Revision 7 | English
 
 PART I — DESCRIPTION
 
@@ -33,11 +33,11 @@ The reactor's present operational condition cannot be determined from the termin
 
 PROJECT P-039-O-178
 
-An object associated with a classified government project bears the designation P-039-O-178. It resembles a tessellated coaster and is reported to consist of depleted O-178. The object is highly sought after by collectors.
+Object-393 designates a class of tessellated coasters associated with the classified government project P-039-O-178. Specimens are highly sought after by collectors.
 
-The pattern is understood to represent at least a portion of Substructure-178. Its resemblance to a decorative hyperbolic tessellation has made its original function difficult to distinguish from its appearance as an ordinary household object. The archive has not established the full extent of the territory represented or the original purpose of the project.
+[S4:The objects consist of depleted O-178. Each specimen's pattern represents the entirety of Substructure-178, changes in response to rearrangements of the HSTO and depends on the specimen's position. Originally manufactured to dispose of depleted O-178, the objects were subsequently altered by Substructure-178 and adopted by the military as maps.]
 
-Refer to Object P-039-O-178 for the photograph and further information.
+Refer to Object-393 for the photograph and further information.
 
 PART II — ATTACHED MATERIALS
 

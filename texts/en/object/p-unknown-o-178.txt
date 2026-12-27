@@ -1,1 +1,56 @@
-test text
+OBOLON ARCHIVE
+OBJECT-393 — P-039-O-178
+Revision 2 | English
+
+PART I — DESCRIPTION
+
+Object-393 designates a class of tessellated coasters associated with the classified government project P-039-O-178.
+
+The pattern on each specimen resembles a hyperbolic tessellation. Despite their appearance as ordinary household objects, specimens are highly sought after by collectors.
+
+The full expansion of the project designation remains unavailable.
+
+MATERIAL COMPOSITION
+
+[S4:Object-393 is composed of depleted Obolonium-178 (O-178). In its depleted state, the element no longer independently produces anomalous effects. It nevertheless remains susceptible to the influence of external anomalous phenomena.]
+
+The material's capacity to be influenced by anomalous phenomena should not be confused with the capacity to generate such phenomena independently. The precise physical mechanism responsible for the changes described below remains undetermined.
+
+CARTOGRAPHICAL PROPERTIES
+
+[S4:The pattern on a specimen of Object-393 is a representation of the entirety of Substructure-178. Its appearance depends on the geographical position of the specimen within the HSTO.]
+
+[S4:The tessellation also changes in response to rearrangements of the HSTO by Substructure-178. Such changes are normally gradual and may pass unnoticed without comparison to the previous appearance of the specimen.]
+
+The pattern is therefore neither a conventional static map nor merely a representation of the immediate surroundings of the specimen. Its interpretation depends in part upon the location of the object itself.
+
+The cartographical properties permit some degree of navigation within Substructure-178. Their practical usefulness is limited, however, and the availability of a specimen does not ensure that a particular destination can be reached.
+
+PROJECT HISTORY
+
+[S4:P-039-O-178 was originally conceived as a means of disposing of depleted O-178 rather than as a cartographical project. Coasters were manufactured on a mass scale, in quantities amounting to tonnes of material. The original hyperbolic pattern was imparted by a specialised mould and was non-anomalous.]
+
+[S4:Substructure-178 subsequently altered the patterns on the coasters, transforming the previously static designs into changing representations of the HSTO.]
+
+[S4:Later military inspections established that the manufactured objects possessed anomalous cartographical properties. The military subsequently made use of the objects as maps without publicly disclosing their revised function.]
+
+The number of specimens presently in circulation and the whereabouts of the remaining manufactured objects are not established by the recovered information.
+
+The designation P-039-O-178 is retained as the project designation. Object-393 identifies the resulting anomalous objects in the archive classification.
+
+PART II — ATTACHED MATERIALS
+
+PHOTOGRAPH 1 — P-039-O-178
+
+Photograph of a tessellated specimen of Object-393.
+Asset: assets/photos/MICSEANIOS/TESSELATED_COASTER.png
+
+ARCHIVE NOTE
+
+A photograph of a specimen records the appearance of its tessellation at a particular position and time. It should not be assumed that the same tessellation will remain applicable to the geometry of Substructure-178 indefinitely.
+
+RELATED ENTRIES
+
+Obolon
+
+END OF ENTRY

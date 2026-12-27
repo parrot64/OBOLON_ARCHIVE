@@ -1,6 +1,6 @@
 OBOLON ARCHIVE — TERMINOLOGY REFERENCE
 Abbreviation reference
-Revision 2 | English
+Revision 3 | English
 
 This is an archive reference page. Entries are arranged approximately by subject rather than by recovery stage. Definitions may reflect different sources and do not imply that every source has complete knowledge of the subject.
 
@@ -25,8 +25,8 @@ Substructure-089. [S3:Recovered military documentation connects the installation
 
 P178 — Informal shorthand for P-O-178.
 
-P-039-O-178 — Designation of a classified government project and its surviving object.
-[S4:The object's tessellated pattern represents at least part of Substructure-178, and the object reportedly consists of depleted O-178.]
+P-039-O-178 — Designation of a classified government project associated with Object-393.
+[S4:The project originally manufactured coasters from depleted O-178. Their tessellated patterns now represent the entirety of Substructure-178 and change according to the HSTO and the specimen's position.]
 The full expansion of its designation is unavailable.
 
 RIF — Reality Integrity Failure
@@ -34,7 +34,7 @@ Proposed technical term for a critical breakdown in the consistency of observed 
 
 T.H.E.M. — [S1:The Hounds are Elongated and Many.]
 T.H.E.Y. — [S1:The Hounds are Elongated and came Yesterday.]
-Both designations refer to the same group. T.H.E.Y. is used as the subject and T.H.E.M. as the object of a sentence, according to context. [S4:Their reported exposure to O-178 lasted approximately 100,000 years in their own experienced time; this duration does not establish their date of appearance in ordinary historical records.]
+Both designations refer to the same group. T.H.E.Y. is used as the subject and T.H.E.M. as the object of a sentence, according to context. [S1:T.H.E.M. preceded T.H.E.Y.; scavengers devised the expansions of the initials later.] [S4:Their reported continuous exposure to O-178-C lasted approximately 100,000 years in their own experienced time; they were subsequently transported to the scene of the incident associated with Obolon's emergence of sentience.]
 
 GWC — Great Wall of China
 Informal name associated with the entry All Roads Lead to the GWC. Ukrainian equivalent: ВКС.
