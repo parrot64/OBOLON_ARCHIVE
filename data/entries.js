@@ -159,7 +159,9 @@ const archiveGroups = [
           "en": "Infinite Loop",
           "uk": "Нескінченна петля"
         },
-        "id": null
+        "id": null,
+        "revision": 2,
+        "sourceHeader": true
       },
       {
         "slug": "reactor-activation",
@@ -184,7 +186,9 @@ const archiveGroups = [
           "en": "Wish Fulfillment",
           "uk": "Виконання бажань"
         },
-        "id": null
+        "id": null,
+        "revision": 2,
+        "sourceHeader": true
       }
     ]
   }

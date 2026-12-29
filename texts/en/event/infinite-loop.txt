@@ -1,1 +1,80 @@
-test text
+OBOLON ARCHIVE
+EVENT — INFINITE LOOP
+Revision 2 | English
+
+DESCRIPTION
+
+Infinite Loop is a recurrent spatial and temporal anomaly reported within Substructure-178. The Event is characterised by anomalous repetitions of an individual within the HSTO.
+
+Unlike an ordinary geographical loop, in which a traveller returns to a previously visited location, Infinite Loop may produce multiple apparent instances of the same traveller. The affected individual does not normally perceive these repetitions.
+
+The exact number of instances has not been established. Their apparently indefinite repetition is the origin of the Event's informal designation.
+
+An Infinite Loop does not necessarily proceed to a critical failure. After a sufficient period of time, the repetitions disappear spontaneously, and the affected individual may continue to exist without having become aware of the Event.
+
+The conditions that determine the duration of an Infinite Loop and the locations at which it occurs remain undetermined.
+
+RECOGNITION
+
+[S1:An individual may observe the repetitions of another person without producing the critical effect associated with the Event. The repeated instances are not necessarily invisible to other observers.]
+
+[S2:The critical effect is associated with the affected individual recognising the existence of multiple instances of themself. The recognition, rather than direct visual contact alone, is sufficient to produce the effect. Indirect perception of the repetitions may therefore have the same consequences.]
+
+[S2:An individual can remain within an Infinite Loop without undergoing this effect as long as they do not recognise the repetitions as instances of themself. Recognition may occur unintentionally or as a result of another individual's interference.]
+
+The archive has not established whether the effect requires absolute certainty or whether suspicion alone is sufficient.
+
+REALITY INTEGRITY FAILURE
+
+[S3:Recognition of one's own repetitions initiates a critical breakdown in the consistency of reality, informally described as a universe bug and provisionally designated a Reality Integrity Failure (RIF).]
+
+[S4:Following the critical phase of the Event, the affected individual's continued existence is no longer consistent with the surrounding reality. References to the individual disappear or become inaccessible, leaving anomalous omissions and redacted passages in existing records.]
+
+[S4:One interpretation proposes that this process functions as an automatic correction performed by reality itself. Under this interpretation, the inconsistency is resolved by removing the affected individual from the ordinary state of reality rather than by correcting the surrounding geometry.]
+
+This interpretation remains provisional. The archive has not established the precise relationship between the recognition of the anomaly and the resulting RIF.
+
+ORIGIN
+
+[S3:Infinite Loop is believed to be a residual consequence of the original major failure of P-O-178, rather than an arrangement deliberately produced by Substructure-178. The disturbances associated with the failure may persist and propagate throughout the HSTO, in a manner analogous to ripples or echoes.]
+
+The analogy does not establish that the disturbances obey the same physical laws as ordinary waves or that each occurrence can be traced to a particular activation of the reactor.
+
+The original failure of P-O-178 should not be confused with the recurrent activations designated Event-117.
+
+RESIDUAL PHENOMENA
+
+[S3:Pine trees have been associated with locations at which the critical phase of an Infinite Loop has occurred. Their relationship to the affected individuals is difficult to establish using ordinary observations.]
+
+[S4:Recovered information indicates that an affected individual is transformed into a pine tree. The resulting tree may retain memories of the individual and exert a limited influence on the HSTO. Faint sounds resembling breathing have also been associated with such trees.]
+
+The retention of memories does not establish that the individual can be restored to their original condition.
+
+MNESTIC RECOVERY
+
+[S4:Mnestic intervention can permit the complete recovery of information concerning individuals affected by the Event, including information that would otherwise be inaccessible due to the anomalous erasure.]
+
+This recovery concerns access to information rather than the restoration of the original individual. The information recovered is not necessarily stable once the mnestic effect has ceased.
+
+The archive has not established whether the discontinuation of mnestic intervention constitutes a separate hazard in its own right. The consequences of different forms of mnestic intervention require separate investigation.
+
+TRANSITIONS BETWEEN CONTINUUMS
+
+[S3:Entry into the HSTO from ordinary space-time is not, by itself, associated with a measurable anomalous effect. Entry into the HSTO from another anomalous continuum has, however, been associated with a similar transformation into a pine tree.]
+
+The similarities between the outcomes are insufficient to establish that both Events are manifestations of the same mechanism. Infinite Loop is therefore not used as a general designation for every Reality Integrity Failure.
+
+ARCHIVE NOTE
+
+The absence of information concerning an individual may itself constitute part of the phenomenon under investigation. A lack of accessible information about a person cannot be used, on its own, to establish that the person never existed.
+
+The spontaneous resolution of an Infinite Loop and the critical resolution of an Infinite Loop through a Reality Integrity Failure are distinct outcomes of the same Event.
+
+RELATED ENTRIES
+
+Obolon
+Pochaina O-178 Reactor
+Activation of P-O-178
+Abbreviation Reference
+
+END OF ENTRY
